@@ -16,7 +16,9 @@ currently experimenting in MERN, getting deeper into backend, and exploring AI �
 ### `stack`
 
 **frontend** — HTML · CSS · JavaScript · React · Tailwind
+
 **backend** — Node · Express · MongoDB
+
 **tools** — Git · GitHub · Postman · Figma · Vercel
 
 
